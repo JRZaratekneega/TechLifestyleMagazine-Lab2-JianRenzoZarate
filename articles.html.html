@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Articles - Tech & Lifestyle Weekly</title>
+  <meta name="description" content="Explore in-depth articles on technology, travel, and lifestyle from Tech & Lifestyle Weekly." />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+  <style>
+    body {
+      background: var(--bg, #f5f7fa) url('images/background.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: var(--primary, #2d3142);
+      margin: 0;
+      font-family: 'Roboto', Arial, sans-serif;
+      min-height: 100vh;
+    }
+    header, nav {
+      background: var(--white, #fff);
+      box-shadow: 0 4px 24px rgba(44,62,80,0.08);
+      padding: 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0.5rem 2rem;
+    }
+    .logo img {
+      height: 48px;
+      width: auto;
+      display: block;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--primary, #2d3142);
+      font-weight: 500;
+      font-size: 1.1rem;
+      transition: color 0.2s;
+    }
+    nav a[aria-current="page"], nav a:hover {
+      color: var(--accent, #ef8354);
+    }
+    main {
+      max-width: 1100px;
+      margin: 2rem auto 0 auto;
+      padding: 0 2rem 2rem 2rem;
+      background: rgba(255,255,255,0.95);
+      border-radius: 12px;
+      box-shadow: 0 4px 24px rgba(44,62,80,0.08);
+    }
+    .articles {
+      margin: 2.5rem 0 2rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+    .article-card {
+      background: var(--white, #fff);
+      border-radius: 10px;
+      box-shadow: 0 4px 24px rgba(44,62,80,0.08);
+      width: 320px;
+      padding: 1.5rem 1rem 1rem 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.18s, box-shadow 0.18s;
+    }
+    .article-card:hover {
+      transform: translateY(-6px) scale(1.03);
+      box-shadow: 0 8px 32px rgba(44,62,80,0.15);
+    }
+    .article-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+    .article-card h2 {
+      font-size: 1.3rem;
+      margin: 0.5rem 0 0.5rem 0;
+      color: var(--accent, #ef8354);
+      font-family: 'Merriweather', serif;
+    }
+    .article-card p {
+      color: #444;
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+      text-align: center;
+    }
+    .read-more {
+      margin-top: auto;
+      background: var(--accent, #ef8354);
+      color: var(--white, #fff);
+      border: none;
+      border-radius: 4px;
+      padding: 0.5rem 1.2rem;
+      font-size: 1rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s;
+      font-weight: 500;
+    }
+    .read-more:hover {
+      background: #d76b2b;
+    }
+    footer {
+      background: var(--primary, #2d3142);
+      color: var(--white, #fff);
+      text-align: center;
+      padding: 1.2rem 0;
+      margin-top: 2rem;
+      font-size: 1rem;
+      letter-spacing: 0.03em;
+    }
+    @media (max-width: 900px) {
+      .articles {
+        flex-direction: column;
+        align-items: center;
+      }
+      nav {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+      }
+      main {
+        padding: 0 0.5rem 2rem 0.5rem;
+      }
+    }
+    @media (max-width: 600px) {
+      .article-card {
+        width: 98%;
+        padding: 1rem 0.5rem;
+      }
+      .article-card img {
+        height: 140px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation" role="navigation">
+      <div class="logo">
+        <img src="c:logo.png" alt="Tech & Lifestyle Weekly Logo" />
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="articles.html" aria-current="page">Articles</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" style="text-align:center; padding:2rem 1rem 0 1rem;">
+      <h1 style="font-family:'Merriweather',serif; font-size:2.2rem; color:var(--primary,#2d3142); margin-bottom:0.5rem;">All Articles</h1>
+      <p style="font-size:1.1rem; color:#555; margin-bottom:1.5rem;">In-depth features and guides on technology, travel, and lifestyle.</p>
+    </section>
+    <section class="articles">
+      <div class="article-card" id="ai">
+        <img src="images/ai.jpg" alt="Abstract representation of AI technology" />
+        <h2>AI Trends to Watch</h2>
+        <p>Explore how artificial intelligence is reshaping industries and everyday life.</p>
+        <a href="#" class="read-more" aria-label="Read full article on AI Trends">Read More</a>
+      </div>
+      <div class="article-card" id="tech">
+        <img src="images/tech.jpg" alt="Latest tech gadgets" />
+        <h2>Latest Tech Gadgets</h2>
+        <p>A roundup of the must-have gadgets for this year.</p>
+        <a href="#" class="read-more" aria-label="Read full article on Latest Tech Gadgets">Read More</a>
+      </div>
+      <div class="article-card" id="travel">
+        <img src="images/travel.jpg" alt="Scenic travel destination" />
+        <h2>Travel in 2025</h2>
+        <p>Discover the top destinations and tips for your next adventure.</p>
+        <a href="#" class="read-more" aria-label="Read full article on Travel in 2025">Read More</a>
+      </div>
+      <div class="article-card" id="lifestyle">
+        <img src="images/lifestyle.jpg" alt="Healthy lifestyle concept" />
+        <h2>Lifestyle Hacks</h2>
+        <p>Simple changes to improve your productivity, health, and happiness.</p>
+        <a href="#" class="read-more" aria-label="Read full article on Lifestyle Hacks">Read More</a>
+      </div>
+      <div class="article-card" id="worklife">
+        <img src="images/worklife.jpg" alt="Work-life balance" />
+        <h2>Work-Life Balance</h2>
+        <p>Tips for achieving harmony between career and personal life.</p>
+        <a href="#" class="read-more" aria-label="Read full article on Work-Life Balance">Read More</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Tech & Lifestyle Weekly. All rights reserved.</p>
+  </footer>
+</body>
+</html>
